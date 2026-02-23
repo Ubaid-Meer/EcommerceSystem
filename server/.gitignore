@@ -1,0 +1,46 @@
+# Dependencies
+node_modules/
+package-lock.json
+yarn.lock
+
+# Environment variables
+.env
+.env.local
+.env.production
+
+# Build files
+/build
+/dist
+*.js.map
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+logs/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Backend
+/config/keys.js
+
+# Frontend build
+/frontend/build
+/frontend/node_modules
+
+# Testing
+coverage/
+.nyc_output/
+
+# Uploads
+uploads/
+public/uploads/
